@@ -1,0 +1,60 @@
+Terminal commands
+
+1.for Create a virtual environment
+python -m venv deepfake_env
+
+2.Activate it :
+deepfake_env\Scripts\activate
+
+3.Install all required libraries
+pip install torch torchvision torchaudio
+pip install opencv-python
+pip install numpy
+pip install matplotlib
+pip install scikit-learn
+pip install tqdm
+pip install pandas
+pip install mediapipe
+pip install streamlit
+pip install pillow
+pip install seaborn
+pip install numpy matplotlib scikit-learn tqdm pandas mediapipe streamlit pillow seaborn
+pip install opencv-python mediapipe tqdm numpy
+pip install flask flask-sqlalchemy
+pip install opencv-python pillow numpy torch(after the installation run the command(pip list | findstr flask))
+pip install flask flask-sqlalchemy opencv-python pillow numpy torch torchvision python-dotenv
+
+4.collect a dataset from kaggle
+Link: Kaggle - 140k Real and Fake Faces 
+
+5.for verifying the datastructure 
+dir data\train\real
+
+6. for preprocess the image
+python preprocess.py
+
+7. for check your processed data
+dir data\train\real_faces
+
+8.for check the data distribution
+python check_data.py
+
+9. test_dataset.py
+python test_dataset.py
+
+11. for install the mediapipe
+pip install mediapipe
+pip install tqdm
+
+12 for checking the mediapipe version
+pip show mediapipe
+
+13.for train the model
+python train.py
+
+14.for evaluate the model
+python evaluate.py
+
+15.for running the app
+#streamlit run app.py
+python flask_app.py
